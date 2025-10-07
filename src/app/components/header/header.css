@@ -1,0 +1,73 @@
+/*header{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+
+}
+nav a{
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    padding: 10px 20px;
+   
+}
+nav a:hover{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+}*/
+
+
+
+/* ===== Contenedor general del header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #111;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* ===== Logo ===== */
+.header .logo {
+  height: 60px; /* puedes ajustar la altura */
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.header .logo:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Menú de navegación ===== */
+.header .nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.header .nav a:hover {
+  color: #f5c542;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .header .nav {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header .nav a {
+    margin: 10px;
+  }
+}
